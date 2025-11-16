@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <record id="sale_order_view_search_inherit_eze_technical_test" model="ir.ui.view">
+        <field name="name">sale.order.view.search.inherit</field>
+        <field name="model">sale.order</field>
+        <field name="inherit_id" ref="sale.view_sales_order_filter"/>
+        <field name="arch" type="xml">
+            <xpath expr="//filter[@name='my_sale_orders_filter']" position="after">
+                <filter string="To Approve"
+                        name="to_approve"
+                        domain="[('requires_approval', '=', True), ('is_approved', '=', False)]"/>
+                <filter string="Approved"
+                        name="approved"
+                        domain="[('is_approved', '=', True)]"/>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="sale_order_view_tree_inherit_eze" model="ir.ui.view">
+        <field name="name">sale.order.tree.inherit.eze</field>
+        <field name="model">sale.order</field>
+        <field name="inherit_id" ref="sale.view_quotation_tree_with_onboarding"/>
+        <field name="arch" type="xml">
+            <list position="attributes">
+                <attribute name="decoration-danger">is_old_delivery</attribute>
+            </list>
+            <xpath expr="//field[@name='create_date']" position="after">
+                <field name="last_open_delivery_date" optional="show"/>
+                <field name="is_old_delivery" invisible="1"/>
+            </xpath>
+
+        </field>
+    </record>
+
+    <record id="sale_order_view_form_inherit_eze_technical_test" model="ir.ui.view">
+        <field name="name">sale.order.view.form.inherit</field>
+        <field name="model">sale.order</field>
+        <field name="inherit_id" ref="sale.view_order_form"/>
+        <field name="arch" type="xml">
+            <button name="action_confirm" position="before">
+                <button name="action_approve"
+                        type="object"
+                        string="Approve"
+                        class="btn-primary"
+                        groups="eze_technical_test.group_sale_approver"
+                        invisible="is_approved"/>
+            </button>
+
+            <xpath expr="//notebook" position="inside">
+                <page string="Approval" invisible="not requires_approval">
+                    <group>
+                        <group string="Approval Status">
+                            <field name="requires_approval"/>
+                            <field name="is_approved" readonly="1"/>
+                            <field name="approved_by" readonly="1"/>
+                        </group>
+                    </group>
+                </page>
+            </xpath>
+        </field>
+    </record>
+
+
+</odoo>

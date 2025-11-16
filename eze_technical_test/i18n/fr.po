@@ -1,0 +1,155 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* eze_technical_test
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-11-16 12:32+0000\n"
+"PO-Revision-Date: 2025-11-16 12:32+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: eze_technical_test
+#: model_terms:ir.ui.view,arch_db:eze_technical_test.sale_order_view_form_inherit_eze_technical_test
+msgid "Approval"
+msgstr "Approbation"
+
+#. module: eze_technical_test
+#: model_terms:ir.ui.view,arch_db:eze_technical_test.sale_order_view_form_inherit_eze_technical_test
+msgid "Approval Status"
+msgstr "Statut d’approbation"
+
+#. module: eze_technical_test
+#: model_terms:ir.ui.view,arch_db:eze_technical_test.sale_order_view_form_inherit_eze_technical_test
+msgid "Approve"
+msgstr "Approuver"
+
+#. module: eze_technical_test
+#: model:ir.model.fields,field_description:eze_technical_test.field_sale_order__is_approved
+#: model_terms:ir.ui.view,arch_db:eze_technical_test.sale_order_view_search_inherit_eze_technical_test
+msgid "Approved"
+msgstr "Approuvé"
+
+#. module: eze_technical_test
+#: model:ir.model.fields,field_description:eze_technical_test.field_sale_order__approved_by
+msgid "Approved By"
+msgstr "Approuvé par"
+
+#. module: eze_technical_test
+#. odoo-javascript
+#: code:addons/eze_technical_test/static/src/xml/partner_list.xml:0
+msgid "Birthdate"
+msgstr "Date de naissance"
+
+#. module: eze_technical_test
+#: model:ir.model,name:eze_technical_test.model_res_partner
+msgid "Contact"
+msgstr "Contact"
+
+#. module: eze_technical_test
+#: model:ir.model.fields,help:eze_technical_test.field_sale_order__is_approved
+msgid "Indicates if the sale order has been approved"
+msgstr "Indique si le bon de commande a été approuvé"
+
+#. module: eze_technical_test
+#: model:ir.model.fields,field_description:eze_technical_test.field_sale_order__is_old_delivery
+msgid "Is Old Delivery"
+msgstr "Livraison ancienne"
+
+#. module: eze_technical_test
+#: model:ir.model.fields,field_description:eze_technical_test.field_sale_order__last_open_delivery_date
+msgid "Last Open Delivery"
+msgstr "Dernière livraison ouverte"
+
+#. module: eze_technical_test
+#: model:ir.model.fields,help:eze_technical_test.field_sale_order__last_open_delivery_date
+msgid ""
+"Most recent scheduled date among pickings that are neither done nor "
+"cancelled."
+msgstr "Date planifiée la plus récente parmi les livraisons non faites et non annulées."
+
+#. module: eze_technical_test
+#. odoo-javascript
+#: code:addons/eze_technical_test/static/src/xml/partner_line.xml:0
+msgid "Not specified"
+msgstr "Non spécifié"
+
+#. module: eze_technical_test
+#: model:ir.model.fields,field_description:eze_technical_test.field_sale_order__requires_approval
+msgid "Requires Approval"
+msgstr "Nécessite une approbation"
+
+#. module: eze_technical_test
+#: model:res.groups,name:eze_technical_test.group_sale_approver
+msgid "Sale Approver"
+msgstr "Approbateur des ventes"
+
+#. module: eze_technical_test
+#. odoo-python
+#: code:addons/eze_technical_test/models/sale_order.py:0
+msgid "Sale Order %s has been approved and is ready for confirmation."
+msgstr "Le bon de commande %s a été approuvé et est prêt à être confirmé."
+
+#. module: eze_technical_test
+#. odoo-python
+#: code:addons/eze_technical_test/models/sale_order.py:0
+msgid "Sale Order %s requires approval before confirmation."
+msgstr "Le bon de commande %s nécessite une approbation avant confirmation."
+
+#. module: eze_technical_test
+#. odoo-python
+#: code:addons/eze_technical_test/models/sale_order.py:0
+msgid "Sale Order Approved"
+msgstr "Bon de commande approuvé"
+
+#. module: eze_technical_test
+#. odoo-python
+#: code:addons/eze_technical_test/models/sale_order.py:0
+msgid "Sale Order Requires Approval"
+msgstr "Le bon de commande nécessite une approbation"
+
+#. module: eze_technical_test
+#: model:ir.model,name:eze_technical_test.model_sale_order
+msgid "Sales Order"
+msgstr "Commande client"
+
+#. module: eze_technical_test
+#: model:ir.model.fields,help:eze_technical_test.field_sale_order__requires_approval
+msgid "This sale order requires approval before confirmation"
+msgstr "Ce bon de commande nécessite une approbation avant confirmation"
+
+#. module: eze_technical_test
+#: model_terms:ir.ui.view,arch_db:eze_technical_test.sale_order_view_search_inherit_eze_technical_test
+msgid "To Approve"
+msgstr "À approuver"
+
+#. module: eze_technical_test
+#: model:ir.model.fields,help:eze_technical_test.field_sale_order__is_old_delivery
+msgid "True if the last open delivery is older than 12 months."
+msgstr "Vrai si la dernière livraison ouverte date de plus de 12 mois."
+
+#. module: eze_technical_test
+#. odoo-python
+#: code:addons/eze_technical_test/models/sale_order.py:0
+msgid ""
+"You cannot confirm sale order %s because it hasn't been approved yet. Please"
+" contact a Sale Approver."
+msgstr "Vous ne pouvez pas confirmer le bon de commande %s car il n’a pas encore été approuvé. Veuillez contacter un approbateur des ventes."
+
+#. module: eze_technical_test
+#. odoo-python
+#: code:addons/eze_technical_test/models/sale_order.py:0
+msgid "You don't have permission to approve sale orders."
+msgstr "Vous n’avez pas la permission d’approuver les bons de commande."
+
+#. module: eze_technical_test
+#. odoo-javascript
+#: code:addons/eze_technical_test/static/src/xml/partner_line.xml:0
+msgid "years)"
+msgstr "ans)"

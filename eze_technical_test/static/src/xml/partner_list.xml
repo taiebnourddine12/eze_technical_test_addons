@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates id="template" xml:space="preserve">
+    <t t-name="eze_technical_test.PartnerListExtend" t-inherit="point_of_sale.PartnerList" t-inherit-mode="extension">
+        <xpath expr="//th[contains(@class,'partner-line-email')]" position="after">
+                <th class="py-2 partner-line-birthday" style="width:22%">Birthdate</th>
+        </xpath>
+    </t>
+</templates>
